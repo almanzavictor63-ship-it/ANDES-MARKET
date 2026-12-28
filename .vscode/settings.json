@@ -1,0 +1,22 @@
+{
+    "python.defaultInterpreterPath": "C:\\Users\\Usuario\\AppData\\Local\\Python\\pythoncore-3.14-64\\python.exe",
+    "claudeCode.preferredLocation": "panel",
+    "files.associations": {
+        "*.sql": "sql"
+    },
+    "sqltools.connections": [
+        {
+            "name": "AndesMarket",
+            "driver": "PostgreSQL",
+            "server": "aws-2-us-east-1.pooler.supabase.com",
+            "port": 5432,
+            "database": "postgres",
+            "username": "postgres.jojgeodknidfaeuzfbyo",
+            "pgOptions": {
+                "ssl": {
+                    "rejectUnauthorized": false
+                }
+            }
+        }
+    ]
+}
