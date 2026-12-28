@@ -1,1 +1,2 @@
-"La base de clientes de AndesMarket está concentrada en Perú (60%, 6,000 clientes) frente a Colombia (40%, 4,000 clientes)."
+Primer hallazgo de la primera consulta:"La base de clientes de AndesMarket está concentrada en Perú (60%, 6,000 clientes) frente a Colombia (40%, 4,000 clientes)."
+Segundo hallazgo de la segunda consulta: "El catálogo tiene 500 SKUs distribuidos de forma bastante pareja entre 5 categorías, con un 90.4% activo (452 productos) y un 9.6% inactivo (48). Tecnología lidera en tamaño (108 SKUs), mientras que Hogar concentra la mayor cantidad de productos inactivos (12)." 
